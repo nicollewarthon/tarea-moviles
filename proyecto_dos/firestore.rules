@@ -1,0 +1,39 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /trabajadores/{trabajadorId} {
+      // La aplicación no usa autenticación: los registros y el listado son públicos.
+      allow read: if true;
+      allow create: if esTrabajadorValido();
+      allow update, delete: if false;
+    }
+
+    function esTrabajadorValido() {
+      let datos = request.resource.data;
+      return datos.keys().hasOnly([
+               'nombre',
+               'cargo',
+               'horasTrabajadas',
+               'pagoPorHora',
+               'sueldoCalculado',
+               'fechaRegistro',
+             ]) &&
+          datos.keys().hasAll([
+            'nombre',
+            'cargo',
+            'horasTrabajadas',
+            'pagoPorHora',
+            'sueldoCalculado',
+            'fechaRegistro',
+          ]) &&
+          datos.nombre is string && datos.nombre.size() > 0 &&
+          datos.cargo is string && datos.cargo.size() > 0 &&
+          datos.horasTrabajadas is number && datos.horasTrabajadas > 0 &&
+          datos.pagoPorHora is number && datos.pagoPorHora > 0 &&
+          datos.sueldoCalculado is number &&
+          datos.sueldoCalculado == datos.horasTrabajadas * datos.pagoPorHora &&
+          datos.fechaRegistro is timestamp;
+    }
+  }
+}

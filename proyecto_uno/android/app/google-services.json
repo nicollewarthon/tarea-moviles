@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817463954495",
+    "project_id": "registro-alumnos-app-37175",
+    "storage_bucket": "registro-alumnos-app-37175.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817463954495:android:e620555b00f60d8047bc8a",
+        "android_client_info": {
+          "package_name": "com.example.registro_alumnos_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-y6IDREBSefihr77zBqIXUaGjtOAvEX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902295002265",
+    "project_id": "registro-trabajadores-e9015",
+    "storage_bucket": "registro-trabajadores-e9015.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902295002265:android:77e1ce4a4f2dd3f90d2c08",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_dos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz9Z6vzVsF3f-CB2FriWSLYoYaPt9bdI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
